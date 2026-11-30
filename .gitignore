@@ -1,0 +1,45 @@
+# Local host sources and generated Electron builds
+/VoiceStudio-*/
+/upstream/
+/host-*/
+/iterations/
+/verification/
+/releases/
+/WORK_LOG.md
+node_modules/
+out/
+build/
+coverage/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Local accounts, project state, recordings and model weights
+.env
+.env.*
+*.pem
+*.key
+.m1-desktop-profile/
+.voice-director-backup/
+*.db
+*.sqlite*
+*.log
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+
+# Track only the verified distribution, not arbitrary build output
+*.zip
+/dist/*
+!/dist/VoiceDirector-M1-VoiceStudio-0.5.8.zip
+!/dist/VoiceDirector-M1-VoiceStudio-0.5.8.zip.sha256
